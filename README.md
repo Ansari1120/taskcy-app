@@ -12,7 +12,7 @@ Taskcy helps small teams plan work, hand it out and follow it until it is done. 
 - **Approvals:** Admins accept or reject new signups.
 - **Tasks:** Due date, priority, status and optional expiry. Members swipe to move a task forward, comment and attach images. Admins create and edit tasks.
 - **Projects:** Progress, people and tasks for each project.
-- **Teams:** Group people once and assign work to all of them.
+- **Teams:** Group people once and assign work to all of them. Since 1.4.0 each team has a description, a lead and its own page with progress, overdue work and every member's workload.
 - **Labels:** One shared list to sort, find and report on work. A label can alert the team.
 - **Notifications:** In-app and push updates, urgent ones first.
 - **Reports and statistics:** Tap any number to see the tasks behind it.
@@ -59,7 +59,7 @@ If you have an older Taskcy build installed, this one installs as a separate app
 
 ### Teams
 
-<img src="screenshots/teams/01-admin-teams.png" width="200" alt="Admin teams" title="Admin teams"> <img src="screenshots/teams/02-new-team-form.png" width="200" alt="New team form" title="New team form"> <img src="screenshots/teams/03-user-teams.png" width="200" alt="User teams" title="User teams">
+<img src="screenshots/teams/01-admin-teams.png" width="200" alt="Teams (admin)" title="Teams (admin)"> <img src="screenshots/teams/04-admin-team-detail.png" width="200" alt="Team detail (admin)" title="Team detail (admin)"> <img src="screenshots/teams/06-edit-team-form.png" width="200" alt="Edit team and lead" title="Edit team and lead"> <img src="screenshots/teams/02-new-team-form.png" width="200" alt="New team" title="New team"> <img src="screenshots/teams/03-user-teams.png" width="200" alt="Teams (member)" title="Teams (member)"> <img src="screenshots/teams/05-member-team-detail.png" width="200" alt="Team detail (member)" title="Team detail (member)">
 
 ### Labels
 
