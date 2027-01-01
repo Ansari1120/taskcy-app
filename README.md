@@ -13,6 +13,7 @@ Taskcy helps small teams plan work, hand it out and follow it until it is done. 
 - **Tasks:** Due date, priority, status and optional expiry. Members swipe to move a task forward, comment and attach images. Admins create and edit tasks.
 - **Projects:** Progress, people and tasks for each project.
 - **Teams:** Group people once and assign work to all of them. Since 1.4.0 each team has a description, a lead and its own page with progress, overdue work and every member's workload.
+- **Autopilot:** Repeating team work that hands itself out in fair turns, with passing, away days and due-date check-ins. New in 1.5.0.
 - **Labels:** One shared list to sort, find and report on work. A label can alert the team.
 - **Notifications:** In-app and push updates, urgent ones first.
 - **Reports and statistics:** Tap any number to see the tasks behind it.
@@ -60,6 +61,25 @@ If you have an older Taskcy build installed, this one installs as a separate app
 ### Teams
 
 <img src="screenshots/teams/01-admin-teams.png" width="200" alt="Teams (admin)" title="Teams (admin)"> <img src="screenshots/teams/04-admin-team-detail.png" width="200" alt="Team detail (admin)" title="Team detail (admin)"> <img src="screenshots/teams/06-edit-team-form.png" width="200" alt="Edit team and lead" title="Edit team and lead"> <img src="screenshots/teams/02-new-team-form.png" width="200" alt="New team" title="New team"> <img src="screenshots/teams/03-user-teams.png" width="200" alt="Teams (member)" title="Teams (member)"> <img src="screenshots/teams/05-member-team-detail.png" width="200" alt="Team detail (member)" title="Team detail (member)">
+
+### Autopilot
+
+- **Schedules:** an admin adds a daily, weekly or monthly duty on a team's screen, with optional details, due after a number of days, priority and pause
+- **Fair turns:** each run creates a task for the free member with the fewest open tasks; ties go to whoever has waited longest. The task shows why they were picked
+- **Pass this turn:** a member gives a reason, the task moves to the next free member, and the one who passed is first in line next time
+- **Away until:** set on Profile, so no turns arrive while you are away
+- **Check-ins:** for any assigned task, the day before it is due members are asked On track, Need help or Blocked. The assigner hears about help and blocked, and about no reply on the due day
+
+Runs are day-based, in the team's time zone (UTC+5): a daily job runs at 8am, and due runs are also picked up when someone opens notifications.
+
+| In Autopilot | Admin | Member |
+|---|---|---|
+| Create, edit, pause and delete schedules | Yes | No |
+| See a team's schedules and whose turn is next | Yes | Yes |
+| Pass a turn, answer a check-in, set "Away until" | No | Yes |
+| Hear about passes, help, blocked and no reply | Yes, for work they assigned | No |
+
+<img src="screenshots/autopilot/01-team-autopilot.png" width="200" alt="Autopilot on a team" title="Autopilot on a team"> <img src="screenshots/autopilot/02-new-schedule.png" width="200" alt="New schedule" title="New schedule"> <img src="screenshots/autopilot/03-autopilot-turn.png" width="200" alt="Your turn" title="Your turn"> <img src="screenshots/autopilot/04-admin-activity.png" width="200" alt="Blocked and passed" title="Blocked and passed"> <img src="screenshots/autopilot/05-away-until.png" width="200" alt="Away until" title="Away until">
 
 ### Labels
 
